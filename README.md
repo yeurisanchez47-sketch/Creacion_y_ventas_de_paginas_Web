@@ -37,3 +37,5 @@ Documentacion: Esta carpeta ba a contener la decripson, los objetivos y la plani
 src:Esta carpeta gurdara los archivos utilizados para desarrollar el proyecto.
 
 Evidencias: guardara las evidencias del progreso
+
+Mockups:En esta carpeta se guardaran los diseño de las pantallas de la plataforma Web.
